@@ -1,0 +1,21 @@
+[
+  {
+    "id": "tickets-weekly-friday",
+    "message": "Time to do the tickets!",
+    "cron": "0 16 * * 5",
+    "recurring": true
+  },
+  {
+    "time": "16:40",
+    "message": "dun dun"
+  },
+  {
+    "time": "18:30",
+    "message": "dooooooo"
+  },
+  {"id": "test-every-minute",
+   "message": "This is a test reminder that runs every minute.", 
+   "cron": "* * * * *", 
+   "recurring": true
+  }
+]
